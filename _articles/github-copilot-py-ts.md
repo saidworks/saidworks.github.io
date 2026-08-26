@@ -1,6 +1,6 @@
 ---
 title: "GitHub Copilot in VS Code for Angular, Flask & FastAPI"
-date: 2025-08-26
+date: 2026-08-25
 tags:
   - ai
   - assistants
