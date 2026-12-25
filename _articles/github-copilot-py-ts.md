@@ -150,7 +150,7 @@ Copilot scaffolds `@Component`, template HTML, class logic, service calls.
 
 GitHub Copilot transforms VS Code into an AI-powered IDE, enhancing TypeScript, Python, and full-stack development while fitting into Azure deployment workflows—all with minimal interruption to your coding flow.
 
-[1]: https://code.visualstudio.com/docs/copilot/getting-started "Get started with GitHub Copilot in VS Code"
+[1]: https://code.visualstudio.com/docs/copilot/setup "Set up GitHub Copilot in VS Code"
 [2]: https://www.reddit.com/r/angular/comments/1ftt057/what_are_your_must_have_vs_code_plugins_for/ "What are your must have vs code plugins for angular? - Reddit"
 [3]: https://www.reddit.com/r/Python/comments/1eeeoti/cool_services_youve_made_with_fastapi/ "Cool services you've made with FastAPI : r/Python - Reddit"
 [4]: https://docs.github.com/en/copilot/tutorials/writing-tests-with-github-copilot "Writing tests with GitHub Copilot"
