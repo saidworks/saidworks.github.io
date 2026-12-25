@@ -29,6 +29,7 @@ exclude:
   - SETUP_GUIDE.md
   - ARTICLE_REFERENCE.md
   - CLAUDE.md
+  - AGENTS.md
   - _scripts
   - _templates
   - "*.sh"
