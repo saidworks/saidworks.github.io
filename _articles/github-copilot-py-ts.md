@@ -131,11 +131,13 @@ Copilot scaffolds `@Component`, template HTML, class logic, service calls.
 
 ---
 
-## ⚙️ Local Fallback Options
+## ⚙️ Usage Limits & Local Fallback Options
 
-* The **Copilot Free Plan** offers limited monthly completions and chat queries; suggestions continue until quota is depleted. ([arXiv][7], [Visual Studio Code][1], [Wikipedia][8])
-* Use **Copilot CLI** (`gh copilot suggest`) inside terminal for offline snippet generation (cache-dependent).
-* Save common patterns locally or switch to other local AI assistants if quota is reached.
+* The **Copilot Free** plan includes up to 2,000 code completions per month and an allowance of AI credits. ([GitHub Docs][7])
+* **Copilot CLI** brings Copilot to the terminal. Run `copilot` for an interactive session, or pass a single prompt with `copilot -p "your prompt"`. It replaces the older `gh copilot suggest` extension, which was deprecated in October 2025. ([GitHub Docs][8], [GitHub][9])
+* For **offline work**, Copilot CLI can use a local model, for example one served by Ollama. Set `COPILOT_OFFLINE=true` to stop it from contacting GitHub's servers. ([GitHub Docs][10])
+* In VS Code, local models cover chat but not inline suggestions, which still require a GitHub account. ([Visual Studio Code][11])
+* Save common patterns locally or switch to a local AI assistant if you reach your quota.
 
 ---
 
@@ -146,7 +148,7 @@ Copilot scaffolds `@Component`, template HTML, class logic, service calls.
 | **Angular**             | Autocomplete, component/service scaffolding, template logic                   |
 | **Flask** / **FastAPI** | Route generation (`@app.get`), Pydantic models, dependency logic, test stubs  |
 | **Azure**               | CLI deployment, Dockerfile scaffolding, SQL model generation, CI/CD pipelines |
-| **Offline**             | Cached completion use, Copilot CLI as fallback                                |
+| **Offline**             | Copilot CLI with a local model (e.g. Ollama); no inline suggestions           |
 
 GitHub Copilot transforms VS Code into an AI-powered IDE, enhancing TypeScript, Python, and full-stack development while fitting into Azure deployment workflows—all with minimal interruption to your coding flow.
 
@@ -156,5 +158,8 @@ GitHub Copilot transforms VS Code into an AI-powered IDE, enhancing TypeScript
 [4]: https://docs.github.com/en/copilot/tutorials/writing-tests-with-github-copilot "Writing tests with GitHub Copilot"
 [5]: https://en.wikipedia.org/wiki/FastAPI "FastAPI"
 [6]: https://code.visualstudio.com/docs/copilot/overview "GitHub Copilot in VS Code"
-[7]: https://arxiv.org/abs/2305.06439 "Measuring the Runtime Performance of C++ Code Written by Humans using GitHub Copilot"
-[8]: https://en.wikipedia.org/wiki/GitHub_Copilot "GitHub Copilot"
+[7]: https://docs.github.com/en/copilot/get-started/plans "Plans for GitHub Copilot"
+[8]: https://docs.github.com/en/copilot/how-tos/copilot-cli/cli-getting-started "Getting started with GitHub Copilot CLI"
+[9]: https://github.com/github/gh-copilot "GitHub Copilot in the CLI (deprecated)"
+[10]: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models "Using your own LLM models in GitHub Copilot CLI"
+[11]: https://code.visualstudio.com/docs/agent-customization/model-providers "Model providers in VS Code"
